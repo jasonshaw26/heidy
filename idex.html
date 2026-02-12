@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>for Heidy 💕</title>
+    <style>
+        body {
+            background: #fff0f3;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            margin: 0;
+        }
+        .box {
+            background: white;
+            max-width: 500px;
+            width: 100%;
+            padding: 40px;
+            border-radius: 30px;
+            box-shadow: 0 10px 30px rgba(255, 150, 170, 0.2);
+            border: 1px solid #ffccd5;
+        }
+        h1 {
+            color: #c44569;
+            font-size: 32px;
+            margin-top: 0;
+            margin-bottom: 8px;
+            font-family: Georgia, serif;
+        }
+        .sub {
+            color: #a06b74;
+            font-style: italic;
+            border-bottom: 1px solid #ffccd5;
+            padding-bottom: 20px;
+            margin-bottom: 25px;
+        }
+        .message {
+            background: #fff5f7;
+            padding: 25px;
+            border-radius: 20px;
+            margin: 25px 0;
+            line-height: 1.7;
+        }
+        .greeting {
+            font-size: 24px;
+            color: #c44569;
+            margin: 0 0 10px 0;
+            font-family: Georgia, serif;
+        }
+        .romantic-line {
+            font-size: 18px;
+            color: #b45f6b;
+            font-style: italic;
+            margin: 15px 0;
+        }
+        .section-title {
+            color: #c44569;
+            font-size: 20px;
+            margin: 25px 0 15px 0;
+            font-family: Georgia, serif;
+        }
+        .sweet-item {
+            padding: 12px 0;
+            border-bottom: 1px dashed #ffccd5;
+            display: flex;
+            align-items: baseline;
+            gap: 10px;
+            color: #665154;
+        }
+        .sweet-item:last-child {
+            border-bottom: none;
+        }
+        .emoji {
+            font-size: 20px;
+            min-width: 35px;
+        }
+        .quote {
+            background: #ffeef0;
+            padding: 25px;
+            border-radius: 15px;
+            margin: 30px 0;
+            border-left: 5px solid #ffb6c1;
+            font-style: italic;
+            color: #6a5458;
+        }
+        
+        /* BUTTON STYLES */
+        .button-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            justify-content: center;
+            margin: 30px 0;
+        }
+        
+        .cute-btn {
+            background: white;
+            border: 2px solid #ffb6c1;
+            color: #c44569;
+            padding: 14px 18px;
+            border-radius: 50px;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.2s;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 8px rgba(255, 180, 190, 0.1);
+            flex: 1 1 calc(50% - 12px);
+            justify-content: center;
+        }
+        
+        .cute-btn:hover {
+            background: #fff0f3;
+            border-color: #ff9eb5;
+            transform: scale(0.98);
+            box-shadow: 0 6px 12px rgba(255, 150, 170, 0.2);
+        }
+        
+        .message-btn {
+            background: none;
+            border: 2px solid #ffb6c1;
+            color: #c44569;
+            padding: 14px 25px;
+            border-radius: 50px;
+            font-size: 16px;
+            cursor: pointer;
+            margin: 10px 0;
+            font-weight: bold;
+            width: 100%;
+            transition: 0.2s;
+        }
+        
+        .message-btn:hover {
+            background: #fff0f3;
+            border-color: #ff9eb5;
+        }
+        
+        .hidden-message {
+            display: none;
+            background: #fff9fb;
+            padding: 25px;
+            border-radius: 20px;
+            margin: 20px 0;
+            border: 1px solid #ffccd5;
+            color: #5e4a4e;
+            line-height: 1.7;
+            animation: fadeIn 0.5s;
+        }
+        
+        .show {
+            display: block;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .signature {
+            margin-top: 35px;
+            color: #c44569;
+            font-size: 28px;
+            font-family: Georgia, serif;
+            border-top: 2px dashed #ffccd5;
+            padding-top: 25px;
+            text-align: right;
+        }
+        
+        .signature span {
+            display: block;
+            font-size: 14px;
+            color: #8c6a70;
+            font-style: italic;
+            font-family: Arial;
+            margin-top: 5px;
+        }
+        
+        .reaction-box {
+            background: #fff9fb;
+            padding: 15px;
+            border-radius: 15px;
+            margin: 15px 0;
+            color: #c44569;
+            text-align: center;
+            font-style: italic;
+            border: 1px dashed #ffb6c1;
+            min-height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>for Heidy</h1>
+        <div class="sub">a little something just for you</div>
+        
+        <!-- MESSAGE -->
+        <div class="message">
+            <div class="greeting">hi Heidy,</div>
+            <div class="romantic-line">you've been on my mind lately.</div>
+            <p style="color: #665154;">not in an overwhelming way — just in the soft, quiet moments. when i see something pretty, or when it's late at night and everything is still.</p>
+            <p style="color: #7a6065;">i don't know what this is yet, but i know it's sweet. and i wanted to share something sweet with you. 💭</p>
+        </div>
+        
+        <!-- SWEET THINGS ABOUT HEIDY -->
+        <div class="section-title">sweet things about Heidy ✨</div>
+        
+        <div style="margin: 20px 0;">
+            <div class="sweet-item">
+                <span class="emoji">🪐</span>
+                <span>you have this calm, dreamy energy. like being around you makes the world slow down a little.</span>
+            </div>
+            <div class="sweet-item">
+                <span class="emoji">🎨</span>
+                <span>the way you see beauty in small things. you notice sunsets, pretty cafes, the good light.</span>
+            </div>
+            <div class="sweet-item">
+                <span class="emoji">🕯️</span>
+                <span>your voice is gentle. i think i could listen to you talk about anything.</span>
+            </div>
+            <div class="sweet-item">
+                <span class="emoji">🌸</span>
+                <span>you feel like spring. soft, warm, and everything starts blooming when you smile.</span>
+            </div>
+            <div class="sweet-item">
+                <span class="emoji">☁️</span>
+                <span>you're not trying too hard. you're just genuinely kind, and that's rare.</span>
+            </div>
+            <div class="sweet-item">
+                <span class="emoji">🌙</span>
+                <span>you're the kind of pretty that hits you slowly. and then you can't stop thinking about it.</span>
+            </div>
+            <div class="sweet-item">
+                <span class="emoji">📝</span>
+                <span>i remember little things you've said. you leave small marks in my memory.</span>
+            </div>
+            <div class="sweet-item">
+                <span class="emoji">💭</span>
+                <span>honestly? you're just really, really lovely. and i'm not sure you know that.</span>
+            </div>
+        </div>
+        
+        <!-- LANA DEL REY QUOTE -->
+        <div class="quote">
+            <p style="font-size: 18px; margin-bottom: 10px;">“I know you will, I know you will, I know that you will”</p>
+            <p style="color: #ac8086;">— Young and Beautiful, Lana Del Rey</p>
+        </div>
+        
+        <!-- REACTION BOX - shows responses to button clicks -->
+        <div id="reaction" class="reaction-box">
+            💕 click a button below 💕
+        </div>
+        
+        <!-- 6 CUTE BUTTONS FOR HEIDY TO CLICK -->
+        <div class="button-container">
+            <button class="cute-btn" onclick="showReaction('🌸')">
+                <span>🌸</span> you're sweet
+            </button>
+            <button class="cute-btn" onclick="showReaction('💕')">
+                <span>💕</span> this made me smile
+            </button>
+            <button class="cute-btn" onclick="showReaction('🦋')">
+                <span>🦋</span> i feel special
+            </button>
+            <button class="cute-btn" onclick="showReaction('✨')">
+                <span>✨</span> you're cute
+            </button>
+            <button class="cute-btn" onclick="showReaction('🌷')">
+                <span>🌷</span> thank you
+            </button>
+            <button class="cute-btn" onclick="showReaction('💭')">
+                <span>💭</span> i'm blushing
+            </button>
+        </div>
+        
+        <!-- ONE MORE THING BUTTON -->
+        <button id="noteBtn" class="message-btn" onclick="showNote()">
+            💌 one more thing 💌
+        </button>
+        
+        <!-- HIDDEN NOTE -->
+        <div id="secretNote" class="hidden-message">
+            <p style="font-size: 20px; color: #c44569; margin-bottom: 15px; font-family: Georgia, serif;">💌 for you 💌</p>
+            Heidy — i hope this makes you smile. and if it doesn't, that's okay too. but i wanted you to know that someone out there thinks you're really, really special. and hopes your day is as beautiful as you are. 🌷
+        </div>
+        
+        <!-- SURPRISE BUTTON -->
+        <button id="surpriseBtn" class="message-btn" onclick="showSurprise()" style="margin-top: 5px; background: #ffe7ea;">
+            🎁 click for a little surprise 🎁
+        </button>
+        
+        <!-- SURPRISE MESSAGE -->
+        <div id="surpriseMessage" class="hidden-message">
+            <p style="font-size: 22px; text-align: center; margin-bottom: 10px;">🌟</p>
+            <p style="text-align: center; color: #c44569; font-size: 18px;">you made someone's world a little brighter just by being you.</p>
+            <p style="text-align: center; margin-top: 15px;">✨✨✨</p>
+        </div>
+        
+        <!-- COMPLIMENT GENERATOR -->
+        <button id="complimentBtn" class="message-btn" onclick="giveCompliment()" style="margin-top: 5px; background: #ffd9e0;">
+            💬 need a compliment? 💬
+        </button>
+        
+        <!-- COMPLIMENT DISPLAY -->
+        <div id="complimentDisplay" class="hidden-message">
+            <!-- compliments appear here -->
+        </div>
+        
+        <!-- SIGNATURE -->
+        <div class="signature">
+            [your name]
+            <span>just because</span>
+        </div>
+        
+        <p style="text-align: center; color: #c79ca3; font-size: 12px; margin-top: 25px;">
+            💕 6 buttons to click + 3 surprises 💕
+        </p>
+    </div>
+    
+    <script>
+        // REACTION FUNCTION - for the 6 cute buttons
+        function showReaction(emoji) {
+            var reaction = document.getElementById('reaction');
+            
+            if (emoji === '🌸') {
+                reaction.innerHTML = '🌸 "you are sweet" — you too, Heidy. 🌸';
+            } else if (emoji === '💕') {
+                reaction.innerHTML = '💕 this made me smile — your smile is the whole point. 💕';
+            } else if (emoji === '🦋') {
+                reaction.innerHTML = '🦋 you are special — i\'m glad you know that now. 🦋';
+            } else if (emoji === '✨') {
+                reaction.innerHTML = '✨ you\'re cute — coming from you, that means everything. ✨';
+            } else if (emoji === '🌷') {
+                reaction.innerHTML = '🌷 thank you — no, thank YOU for existing. 🌷';
+            } else if (emoji === '💭') {
+                reaction.innerHTML = '💭 i\'m blushing — good. you deserve to know. 💭';
+            }
+            
+            reaction.style.background = '#ffe9ee';
+            setTimeout(function() {
+                reaction.style.background = '#fff9fb';
+            }, 500);
+        }
+        
+        // ONE MORE THING BUTTON
+        function showNote() {
+            var note = document.getElementById('secretNote');
+            var btn = document.getElementById('noteBtn');
+            
+            if (note.classList.contains('show')) {
+                note.classList.remove('show');
+                btn.innerHTML = '💌 one more thing 💌';
+            } else {
+                note.classList.add('show');
+                btn.innerHTML = '☁️ close ☁️';
+            }
+        }
+        
+        // SURPRISE BUTTON
+        function showSurprise() {
+            var surprise = document.getElementById('surpriseMessage');
+            var btn = document.getElementById('surpriseBtn');
+            
+            if (surprise.classList.contains('show')) {
+                surprise.classList.remove('show');
+                btn.innerHTML = '🎁 click for a little surprise 🎁';
+            } else {
+                surprise.classList.add('show');
+                btn.innerHTML = '🎁 surprise! 🎁';
+            }
+        }
+        
+        // COMPLIMENT GENERATOR
+        var compliments = [
+            "you have a beautiful soul. 🌸",
+            "your energy is calming, like a quiet sunset. 🌅",
+            "you notice the good in people — that's rare and beautiful. 💭",
+            "you deserve to be adored. 💕",
+            "your presence is a gift. 🎁",
+            "you're more than enough. you always have been. ✨",
+            "someone is lucky just to know you. 🦋",
+            "your heart is gentle and kind. 🌷",
+            "you leave little marks of kindness everywhere you go. 📝",
+            "the world is softer because you're in it. 🕯️"
+        ];
+        
+        function giveCompliment() {
+            var complimentDiv = document.getElementById('complimentDisplay');
+            var btn = document.getElementById('complimentBtn');
+            
+            // Get random compliment
+            var randomIndex = Math.floor(Math.random() * compliments.length);
+            var compliment = compliments[randomIndex];
+            
+            // Show compliment
+            complimentDiv.innerHTML = '<p style="text-align: center; color: #c44569; font-size: 18px;">✨</p><p style="text-align: center; font-size: 16px; line-height: 1.6;">' + compliment + '</p><p style="text-align: center; margin-top: 10px;">💗</p>';
+            
+            if (!complimentDiv.classList.contains('show')) {
+                complimentDiv.classList.add('show');
+            } else {
+                // Just update the content if already showing
+            }
+            
+            btn.innerHTML = '💬 another compliment? 💬';
+        }
+        
+        // REPLACE WITH YOUR NAME
+        var yourName = "______";  // <-- PUT YOUR NAME HERE
+        
+        if (yourName !== "______") {
+            document.body.innerHTML = document.body.innerHTML.replace(/\[your name\]/g, yourName);
+        } else {
+            document.body.innerHTML = document.body.innerHTML.replace(/\[your name\]/g, 'me');
+        }
+    </script>
+</body>
+</html>
